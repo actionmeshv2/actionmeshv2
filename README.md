@@ -5,8 +5,6 @@
 <img src="https://github.com/user-attachments/assets/b18c4309-efbd-43f7-a28c-4ebd32185749#gh-dark-mode-only" alt="ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation">
 </p>
 
-<sup>1</sup>Meta Reality Labs&emsp;<sup>2</sup>SpAItial&emsp;<sup>3</sup>University College London
-
 </div>
 
 https://github.com/user-attachments/assets/80dd00be-aa39-430b-8687-d7d6345293f9
