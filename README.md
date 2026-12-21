@@ -5,11 +5,6 @@
 <img src="https://github.com/user-attachments/assets/b18c4309-efbd-43f7-a28c-4ebd32185749#gh-dark-mode-only" alt="ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation">
 </p>
 
-<a href="https://rsabathier.com/">Remy Sabathier</a><sup>1,3</sup>,&nbsp;
-<a href="https://d-novotny.github.io/">David Novotny</a><sup>2</sup>,&nbsp;
-<a href="https://geometry.cs.ucl.ac.uk/">Niloy J. Mitra</a><sup>3</sup>,&nbsp;
-<a href="https://tmonnier.com/">Tom Monnier</a><sup>1</sup>
-<br>
 <sup>1</sup>Meta Reality Labs&emsp;<sup>2</sup>SpAItial&emsp;<sup>3</sup>University College London
 
 </div>
